@@ -1,8 +1,8 @@
 package com.serilum.alternativeworldsavelocation.config;
 
 import com.serilum.alternativeworldsavelocation.util.Reference;
-import com.natamus.collective.config.DuskConfig;
-import com.natamus.collective.functions.DataFunctions;
+import com.serilum.collective.config.DuskConfig;
+import com.serilum.collective.functions.DataFunctions;
 
 import java.io.File;
 import java.util.Arrays;

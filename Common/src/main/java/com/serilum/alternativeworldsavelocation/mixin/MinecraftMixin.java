@@ -3,7 +3,7 @@ package com.serilum.alternativeworldsavelocation.mixin;
 import com.mojang.datafixers.DataFixer;
 import com.serilum.alternativeworldsavelocation.util.Reference;
 import com.serilum.alternativeworldsavelocation.util.Util;
-import com.natamus.collective.functions.ConfigFunctions;
+import com.serilum.collective.functions.ConfigFunctions;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.main.GameConfig;
 import net.minecraft.world.level.storage.LevelStorageSource;
