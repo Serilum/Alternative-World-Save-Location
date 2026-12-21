@@ -4,13 +4,11 @@
   "package": "com.serilum.alternativeworldsavelocation.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
-  	
   ],
   "client": [
   	"MinecraftMixin"
   ],
   "server": [
-
   ],
   "injectors": {
     "defaultRequire": 1
